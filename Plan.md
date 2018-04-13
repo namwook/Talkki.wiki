@@ -1,5 +1,4 @@
-# Plan
-Here are some ideas to improve the application:
+### Here are some ideas to improve the application:
 
 1. Broadcast a message to connected users when someone connects or disconnects
 1. Add support for nicknames
